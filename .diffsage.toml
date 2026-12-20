@@ -1,0 +1,6 @@
+# The team's commit rules: DiffSage's commit-msg hook, `diffsage commit` and the GitHub
+# Action in .github/workflows/commit-check.yml all apply exactly these.
+[commit]
+types = ["feat", "fix", "docs", "test", "refactor", "chore", "ci"]
+scopes = ["cart", "checkout", "docs", "ci"]
+max_subject_length = 72

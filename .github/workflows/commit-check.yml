@@ -1,0 +1,14 @@
+name: Commit messages
+
+on: pull_request
+
+jobs:
+  commit-messages:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pull-requests: write   # for the report comment
+    steps:
+      - uses: actions/checkout@v4
+      # Until the action is released, it runs from its branch; then @v1.7.0.
+      - uses: GunithaR/DiffSage@feature/github-action
