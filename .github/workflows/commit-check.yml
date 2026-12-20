@@ -10,5 +10,4 @@ jobs:
       pull-requests: write   # for the report comment
     steps:
       - uses: actions/checkout@v5
-      # Until the action is released, it runs from its branch; then @v1.7.0.
-      - uses: GunithaR/DiffSage@feature/github-action
+      - uses: GunithaR/DiffSage@v1.7.1
